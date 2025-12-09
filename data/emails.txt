@@ -1,0 +1,8 @@
+user@example.com
+test@gmail.com
+invalid@nonexistentdomain.xyz
+no-mx@example.org
+admin@yandex.ru
+hello@stackoverflow.com
+fake@thisdomainprobablydoesntexist12345.com
+hello@focuspeep.ru
